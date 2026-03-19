@@ -1,6 +1,6 @@
-Проект по дисциплине "Технологии и методы программирования"
-Участники (учебная группа: 251-952):
-[Говоруха Егор](https://github.com/DoOoMB)
-[Грибоедова Таисия](https://github.com/taisiagriboedova-pixel)
-[Лютаева Ксения](https://github.com/auroraborealis51)
-[Бабченко Дмитрий](https://github.com/pingvin2007)
+### Проект по дисциплине "Технологии и методы программирования"
+Участники (учебная группа: 251-953):
+[Пулин Дмитрий](https://github.com/dima76sport)
+[Мосина Виктория](https://github.com/taisiagriboedova-pixel)
+[Сипетина Мария](https://github.com/marysip)
+[Ильяшенко Олеся](https://github.com/milayatereza)
