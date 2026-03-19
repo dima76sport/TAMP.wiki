@@ -5,7 +5,8 @@
 * [Сипетина Мария](https://github.com/marysip)
 * [Ильяшенко Олеся](https://github.com/milayatereza)
 
-![alt](https://i.pinimg.com/736x/7f/83/52/7f8352808b1c22825630cad7bab6a48e.jpg)
-
 ## Документация
 ### Usecase диаграмма
+
+![alt](https://i.pinimg.com/736x/7f/83/52/7f8352808b1c22825630cad7bab6a48e.jpg)
+
