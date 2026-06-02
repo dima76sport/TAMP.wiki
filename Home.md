@@ -10,7 +10,7 @@
 
 
 ## Документация
-### Usecase диаграмма (https://drive.google.com/file/d/1NtKFejoCNv8-NgZZfLBIcCOKJBbBdxL8/view?usp=drive_link)
+### Usecase диаграмма(https://drive.google.com/file/d/1NtKFejoCNv8-NgZZfLBIcCOKJBbBdxL8/view?usp=drive_link)
 
 [тут]
 
