@@ -10,9 +10,9 @@
 
 
 ## Документация
-### Usecase диаграмма
+### Usecase диаграмма (https://drive.google.com/file/d/1NtKFejoCNv8-NgZZfLBIcCOKJBbBdxL8/view?usp=drive_link)
 
-[тут](https://drive.google.com/file/d/1dkR5DcLV7fGVhAf0F9nMNlGd_Wrzpxqn/view?usp=drivesdk)
+[тут]
 
 
 ### Диаграмма классов
